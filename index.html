@@ -79,5 +79,16 @@ function searchFood(){let q=document.getElementById('search').value.toLowerCase(
 function filterFood(q){document.getElementById('search').value=q;searchFood();document.getElementById('restaurants').scrollIntoView({behavior:'smooth'})}
 </script>
  <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {})); }</script>
-</body>
+<button onclick="getLocation()" style="padding:12px;width:100%;background:orange;color:white;border:none;border-radius:10px;">📍 Meri Current Location Bhejo</button>
+<p id="loc"></p>
+<script>
+function getLocation(){
+document.getElementById("loc").innerHTML="Location li ja rahi hai...";
+navigator.geolocation.getCurrentPosition(function(pos){
+let lat=pos.coords.latitude;
+let lon=pos.coords.longitude;
+document.getElementById("loc").innerHTML="Location Mil Gayi! <br><a href='https://www.google.com/maps?q="+lat+","+lon+"'>Map Par Dekho</a>";
+});
+}
+</script></body>
 </html>
