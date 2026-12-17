@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="FAST DELEVAR — good food, delivered fast. Explore local favorites and order in a few taps.">
+    <title>FAST DELEVAR — Good food, fast</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="FAST DELEVAR home">
+        <span class="brand-mark" aria-hidden="true">F<span>↗</span></span>
+        <span class="brand-name">FAST <b>DELEVAR</b></span>
+      </a>
+      <div class="delivery-location">
+        <span class="location-icon" aria-hidden="true">⌖</span>
+        <span><small>Delivering to</small><strong>New Delhi, India</strong></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </div>
+      <nav class="header-actions" aria-label="Main navigation">
+        <a class="nav-link" href="#restaurants">Explore</a>
+        <a class="nav-link" href="#about">About</a>
+        <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping cart">
+          <span aria-hidden="true">▱</span><span class="cart-label">Your cart</span><span class="cart-count" id="cart-count">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBORHOOD, DELIVERED</div>
+          <h1 id="hero-title">A little joy,<br>at your <span>doorstep.</span></h1>
+          <p>Cravings don't wait. Discover the best bites around you, delivered fresh and fast.</p>
+          <form class="search-form" id="search-form" role="search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="search-input">Search food or restaurants</label>
+            <input id="search-input" type="search" placeholder="Search dishes, restaurants..." autocomplete="off">
+            <button type="submit">Find food <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="hero-meta"><span class="rating-stars">★★★★★</span><b>4.9</b><span>from 2,000+ happy bites</span><i></i><span>⚡ 25–35 min</span></div>
+        </div>
+        <div class="hero-art" aria-label="Freshly served food">
+          <div class="hero-blob"></div>
+          <img class="hero-food" src="assets/pizza.svg" alt="Freshly baked pizza topped with colorful vegetables">
+          <div class="floating-note note-top"><span class="note-emoji">🥗</span><span><b>Made with love</b><small>Fresh every day</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-emoji">🚴</span><span><b>On the way!</b><small>Fast, fresh, yours</small></span></div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+        </div>
+      </section>
+
+      <section class="page-wrap categories-section" aria-labelledby="categories-title">
+        <div class="section-heading">
+          <div><span class="section-kicker">WHAT ARE YOU IN THE MOOD FOR?</span><h2 id="categories-title">Pick your craving</h2></div>
+          <button class="text-button" type="button" data-category="All">View all <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="category-list" id="category-list" aria-label="Filter by food category">
+          <button class="category-chip active" type="button" data-category="All"><span>🍽️</span> All food</button>
+          <button class="category-chip" type="button" data-category="Pizza"><span>🍕</span> Pizza</button>
+          <button class="category-chip" type="button" data-category="Burgers"><span>🍔</span> Burgers</button>
+          <button class="category-chip" type="button" data-category="Asian"><span>🍜</span> Asian</button>
+          <button class="category-chip" type="button" data-category="Healthy"><span>🥑</span> Healthy</button>
+          <button class="category-chip" type="button" data-category="Desserts"><span>🍰</span> Desserts</button>
+          <button class="category-chip" type="button" data-category="Drinks"><span>🧋</span> Drinks</button>
+        </div>
+      </section>
+
+      <section class="page-wrap restaurants-section" id="restaurants" aria-labelledby="restaurants-title">
+        <div class="section-heading">
+          <div><span class="section-kicker">GOOD FOOD, GOOD MOOD</span><h2 id="restaurants-title">Popular near you</h2></div>
+          <div class="carousel-controls" aria-label="Restaurant list controls"><button type="button" aria-label="Previous restaurants" id="scroll-left">←</button><button type="button" aria-label="Next restaurants" id="scroll-right">→</button></div>
+        </div>
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="assets/pizza.svg" alt="Wood-fired pizza with fresh basil"><span class="offer-tag">20% OFF</span><button class="favorite" type="button" aria-label="Save Napoli House">♡</button></div>
+            <div class="restaurant-info"><div><h3>Napoli House</h3><span class="cuisine">Italian · Pizza</span></div><span class="restaurant-rating">★ 4.8</span></div>
+            <div class="restaurant-meta"><span>⚡ 20–30 min</span><span>·</span><span>₹₹ · 1.2 km</span></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="assets/burger.svg" alt="Juicy gourmet burger with lettuce and tomato"><span class="offer-tag">FREE DELIVERY</span><button class="favorite" type="button" aria-label="Save Bun & Done">♡</button></div>
+            <div class="restaurant-info"><div><h3>Bun &amp; Done</h3><span class="cuisine">American · Burgers</span></div><span class="restaurant-rating">★ 4.7</span></div>
+            <div class="restaurant-meta"><span>⚡ 25–35 min</span><span>·</span><span>₹ · 1.8 km</span></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="assets/noodles.svg" alt="Comforting bowl of Asian noodles"><span class="offer-tag">POPULAR</span><button class="favorite" type="button" aria-label="Save Wok This Way">♡</button></div>
+            <div class="restaurant-info"><div><h3>Wok This Way</h3><span class="cuisine">Asian · Noodles</span></div><span class="restaurant-rating">★ 4.9</span></div>
+            <div class="restaurant-meta"><span>⚡ 30–40 min</span><span>·</span><span>₹₹ · 2.4 km</span></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="assets/salad.svg" alt="Colorful fresh salad bowl"><span class="offer-tag">FRESH PICK</span><button class="favorite" type="button" aria-label="Save Green Scene">♡</button></div>
+            <div class="restaurant-info"><div><h3>Green Scene</h3><span class="cuisine">Healthy · Salads</span></div><span class="restaurant-rating">★ 4.6</span></div>
+            <div class="restaurant-meta"><span>⚡ 20–30 min</span><span>·</span><span>₹₹ · 1.5 km</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-wrap menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading menu-heading">
+          <div><span class="section-kicker">HANDPICKED FOR YOU</span><h2 id="menu-title">Tasty little things</h2></div>
+          <p class="menu-subtitle">The favorites worth staying in for.</p>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No dishes found. Try another search or category.</p>
+      </section>
+
+      <section class="owner-section" id="about">
+        <div class="page-wrap owner-inner">
+          <div class="owner-avatar" aria-hidden="true">PP</div>
+          <div class="owner-copy"><span class="section-kicker">A LITTLE ABOUT US</span><h2>Good food brings us together.</h2><p>FAST DELEVAR is a free frontend demo built with a big appetite and a love for local food. Created by <strong>Praval Pratap</strong>.</p></div>
+          <a class="instagram-link" href="https://www.instagram.com/official_pravaljatav.10k" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> Follow on Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">F<span>↗</span></span><span class="brand-name">FAST <b>DELEVAR</b></span></a><p>Good food. Good days. Delivered.</p><span>© 2025 FAST DELEVAR · Frontend demo</span></div></footer>
+
+    <button class="mobile-cart" id="mobile-cart" type="button" hidden><span>View cart</span><span id="mobile-cart-total">₹0</span><span class="mobile-cart-count" id="mobile-cart-count">0</span></button>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-modal="true" role="dialog" hidden>
+      <div class="drawer-header"><div><span class="section-kicker">YOUR GOOD STUFF</span><h2 id="cart-title">Your cart <span id="drawer-count">(0)</span></h2></div><button class="close-button" id="close-cart" type="button" aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span>🛍️</span><h3>Your cart is hungry</h3><p>Add something delicious and it'll show up here.</p><button class="primary-button" id="browse-menu" type="button">Browse the menu</button></div>
+      <div class="cart-summary" id="cart-summary" hidden>
+        <div class="bill-line"><span>Subtotal</span><span id="subtotal">₹0</span></div>
+        <div class="bill-line"><span>Delivery fee</span><span id="delivery-fee">₹29</span></div>
+        <div class="bill-line total-line"><strong>Total</strong><strong id="cart-total">₹0</strong></div>
+        <p class="demo-note">Demo checkout only — no payment will be collected.</p>
+        <button class="primary-button checkout-button" id="checkout-button" type="button">Continue to checkout <span>→</span></button>
+      </div>
+    </aside>
+
+    <div class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+      <button class="close-button modal-close" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+      <span class="section-kicker">ALMOST THERE</span>
+      <h2 id="checkout-title">Where should we bring it?</h2>
+      <p class="checkout-intro">This is a demo checkout. No real order or payment will be placed.</p>
+      <form id="checkout-form">
+        <label for="customer-name">Your name</label><input id="customer-name" name="name" required autocomplete="name" placeholder="e.g. Alex Sharma">
+        <label for="customer-address">Delivery address</label><textarea id="customer-address" name="address" required autocomplete="street-address" rows="3" placeholder="House number, street, area"></textarea>
+        <label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98765 43210">
+        <button class="primary-button checkout-button" type="submit">Place demo order <span>→</span></button>
+      </form>
+      <p class="checkout-success" id="checkout-success" role="status" hidden></p>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
